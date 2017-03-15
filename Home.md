@@ -1,5 +1,5 @@
 #Software DC Control
-
+# JAK
 DC Control is a management, control and monitoring system for SNMP devices developed using the language Java. The communication between the devices and the software is performed through the SNMP network management protocol, which makes this project innovating and promising for industrial applications and for monitoring network environments. DC Control was developed for monitoring and controlling data center environments. It is able to diagnose failures in the data center and on the devices projected by real-time analysis of the data received from the monitoring stations created. 
 
 ![](https://github.com/jaimedantas/DC_Control/blob/master/images_wiki/software_main_window.png)
